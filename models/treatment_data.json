@@ -1,0 +1,612 @@
+{
+  "Apple___Apple_scab": {
+    "disease": "Apple Scab",
+    "cause": "Fungal disease caused by Venturia inaequalis.",
+    "symptoms": "Olive-green to brown spots on leaves and fruit, followed by leaf yellowing and premature leaf drop.",
+    "treatment": [
+      "Remove and destroy heavily infected fallen leaves and plant debris.",
+      "Improve air circulation by proper pruning and avoid excessive moisture on foliage.",
+      "Use an appropriate fungicide according to the product label and local agricultural recommendations.",
+      "Apply preventive fungicide management during susceptible growth stages when conditions favor disease."
+    ],
+    "prevention": [
+      "Maintain orchard sanitation.",
+      "Avoid prolonged leaf wetness where possible.",
+      "Prune trees to improve sunlight and air circulation."
+    ]
+  },
+
+  "Apple___Black_rot": {
+    "disease": "Apple Black Rot",
+    "cause": "Fungal disease caused by Botryosphaeria obtusa.",
+    "symptoms": "Brown or purple leaf spots, fruit rot, and dark lesions on branches.",
+    "treatment": [
+      "Remove infected fruit, dead wood, and diseased plant material.",
+      "Prune affected branches and disinfect pruning tools between cuts.",
+      "Improve orchard sanitation and remove mummified fruit.",
+      "Use suitable fungicide management according to local recommendations."
+    ],
+    "prevention": [
+      "Remove dead and diseased wood.",
+      "Avoid leaving rotten fruit in the orchard.",
+      "Maintain good tree health and air circulation."
+    ]
+  },
+
+  "Apple___Cedar_apple_rust": {
+    "disease": "Apple Cedar Rust",
+    "cause": "Fungal disease caused by Gymnosporangium species.",
+    "symptoms": "Yellow-orange spots on leaves that may develop into larger lesions; severe infection can cause premature leaf drop.",
+    "treatment": [
+      "Remove severely affected plant material where practical.",
+      "Reduce exposure to alternate hosts such as nearby susceptible juniper plants where appropriate.",
+      "Use a suitable fungicide according to local agricultural recommendations."
+    ],
+    "prevention": [
+      "Monitor leaves during periods favorable for fungal infection.",
+      "Maintain good air circulation.",
+      "Use resistant plant varieties when available."
+    ]
+  },
+
+  "Apple___healthy": {
+    "disease": "Healthy Apple Leaf",
+    "cause": "No disease detected.",
+    "symptoms": "No major visible disease symptoms detected.",
+    "treatment": [
+      "No disease treatment is required.",
+      "Continue regular monitoring of plant health.",
+      "Maintain adequate water, nutrients, sunlight, and air circulation."
+    ],
+    "prevention": [
+      "Regularly inspect leaves for changes.",
+      "Maintain good orchard sanitation.",
+      "Remove severely damaged or diseased plant material promptly."
+    ]
+  },
+
+  "Blueberry___healthy": {
+    "disease": "Healthy Blueberry Leaf",
+    "cause": "No disease detected.",
+    "symptoms": "No major visible disease symptoms detected.",
+    "treatment": [
+      "No disease treatment is required.",
+      "Continue regular monitoring and maintain appropriate irrigation and nutrition."
+    ],
+    "prevention": [
+      "Maintain good plant spacing and air circulation.",
+      "Remove severely diseased plant material when necessary.",
+      "Monitor plants regularly."
+    ]
+  },
+
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "disease": "Cherry Powdery Mildew",
+    "cause": "Fungal disease caused by powdery mildew fungi.",
+    "symptoms": "White powdery growth on leaves and young shoots, with possible leaf distortion.",
+    "treatment": [
+      "Remove severely infected leaves and shoots where practical.",
+      "Improve air circulation around plants.",
+      "Use an appropriate fungicide according to the product label and local recommendations."
+    ],
+    "prevention": [
+      "Avoid excessive nitrogen fertilization.",
+      "Maintain good spacing and air circulation.",
+      "Monitor young leaves regularly."
+    ]
+  },
+
+  "Cherry_(including_sour)___healthy": {
+    "disease": "Healthy Cherry Leaf",
+    "cause": "No disease detected.",
+    "symptoms": "No major visible disease symptoms detected.",
+    "treatment": [
+      "No disease treatment is required.",
+      "Continue normal plant care and monitoring."
+    ],
+    "prevention": [
+      "Maintain good orchard sanitation.",
+      "Provide appropriate water and nutrition.",
+      "Inspect leaves regularly."
+    ]
+  },
+
+  "Corn_(maize)___Cercospora_leaf_spot_Gray_leaf_spot": {
+    "disease": "Corn Gray Leaf Spot",
+    "cause": "Fungal disease caused by Cercospora species.",
+    "symptoms": "Gray to tan rectangular lesions developing on corn leaves.",
+    "treatment": [
+      "Remove or manage crop residue according to local agricultural practices.",
+      "Use resistant varieties where available.",
+      "Use appropriate fungicide management when recommended for the crop and region."
+    ],
+    "prevention": [
+      "Rotate crops where practical.",
+      "Manage infected crop residue.",
+      "Maintain appropriate plant density and field management."
+    ]
+  },
+
+  "Corn_(maize)___Common_rust_": {
+    "disease": "Corn Common Rust",
+    "cause": "Fungal disease caused by Puccinia sorghi.",
+    "symptoms": "Small reddish-brown rust-colored pustules on leaves.",
+    "treatment": [
+      "Monitor the crop for increasing rust severity.",
+      "Use resistant or tolerant varieties where available.",
+      "Apply an appropriate fungicide only when recommended based on disease severity and local guidance."
+    ],
+    "prevention": [
+      "Use resistant varieties.",
+      "Monitor fields regularly.",
+      "Maintain good crop management."
+    ]
+  },
+
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "disease": "Corn Northern Leaf Blight",
+    "cause": "Fungal disease caused by Exserohilum turcicum.",
+    "symptoms": "Long, gray-green to tan cigar-shaped lesions on leaves.",
+    "treatment": [
+      "Use resistant or tolerant corn varieties where available.",
+      "Manage infected crop residue.",
+      "Use fungicide management when recommended for the crop and region."
+    ],
+    "prevention": [
+      "Rotate crops where practical.",
+      "Use resistant varieties.",
+      "Monitor lower leaves and crop development regularly."
+    ]
+  },
+
+  "Corn_(maize)___healthy": {
+    "disease": "Healthy Corn Leaf",
+    "cause": "No disease detected.",
+    "symptoms": "No major visible disease symptoms detected.",
+    "treatment": [
+      "No disease treatment is required.",
+      "Continue regular crop monitoring and normal crop care."
+    ],
+    "prevention": [
+      "Monitor plants regularly.",
+      "Maintain appropriate irrigation and nutrition.",
+      "Use good field sanitation practices."
+    ]
+  },
+
+  "Grape___Black_rot": {
+    "disease": "Grape Black Rot",
+    "cause": "Fungal disease caused by Guignardia bidwellii.",
+    "symptoms": "Brown leaf spots that may develop dark margins and black fruiting structures; fruit can become shriveled and mummified.",
+    "treatment": [
+      "Remove and destroy infected fruit and plant debris.",
+      "Prune affected material to improve air circulation.",
+      "Use an appropriate fungicide program according to local recommendations."
+    ],
+    "prevention": [
+      "Remove mummified fruit.",
+      "Maintain vineyard sanitation.",
+      "Improve canopy airflow."
+    ]
+  },
+
+  "Grape___Esca_(Black_Measles)": {
+    "disease": "Grape Esca",
+    "cause": "A complex grapevine disease associated with several fungal pathogens.",
+    "symptoms": "Leaf discoloration, tiger-stripe patterns, and possible fruit or wood symptoms.",
+    "treatment": [
+      "Remove and manage severely affected wood according to local viticulture recommendations.",
+      "Avoid spreading pathogens through contaminated pruning equipment.",
+      "Consult a local plant disease specialist for severe cases."
+    ],
+    "prevention": [
+      "Use clean pruning equipment.",
+      "Protect pruning wounds where recommended.",
+      "Remove severely affected plant material."
+    ]
+  },
+
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "disease": "Grape Leaf Blight",
+    "cause": "Fungal leaf disease associated with Isariopsis species.",
+    "symptoms": "Dark leaf spots and progressive leaf damage under favorable environmental conditions.",
+    "treatment": [
+      "Remove severely infected leaves and plant debris.",
+      "Improve canopy ventilation.",
+      "Use an appropriate fungicide according to local recommendations."
+    ],
+    "prevention": [
+      "Maintain good vineyard sanitation.",
+      "Avoid excessive canopy humidity.",
+      "Monitor leaves regularly."
+    ]
+  },
+
+  "Grape___healthy": {
+    "disease": "Healthy Grape Leaf",
+    "cause": "No disease detected.",
+    "symptoms": "No major visible disease symptoms detected.",
+    "treatment": [
+      "No disease treatment is required.",
+      "Continue regular monitoring and normal vineyard care."
+    ],
+    "prevention": [
+      "Maintain good canopy airflow.",
+      "Provide appropriate water and nutrition.",
+      "Inspect vines regularly."
+    ]
+  },
+
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "disease": "Citrus Greening",
+    "cause": "A bacterial disease associated with Candidatus Liberibacter species and spread by psyllid vectors.",
+    "symptoms": "Mottled leaves, yellowing, poor fruit development, and reduced plant vigor.",
+    "treatment": [
+      "There is no reliable cure for an infected tree.",
+      "Remove and manage infected trees according to local agricultural guidance.",
+      "Control the insect vector according to integrated pest management recommendations.",
+      "Use certified disease-free planting material."
+    ],
+    "prevention": [
+      "Monitor for psyllid vectors.",
+      "Use healthy planting material.",
+      "Follow local citrus disease management programs."
+    ]
+  },
+
+  "Peach___Bacterial_spot": {
+    "disease": "Peach Bacterial Spot",
+    "cause": "Bacterial disease caused by Xanthomonas species.",
+    "symptoms": "Small dark spots on leaves and fruit, sometimes followed by leaf shot-holing.",
+    "treatment": [
+      "Remove severely infected plant material where practical.",
+      "Avoid unnecessary overhead irrigation.",
+      "Use disease management products only according to local recommendations and labels."
+    ],
+    "prevention": [
+      "Use resistant varieties where available.",
+      "Maintain good orchard sanitation.",
+      "Avoid prolonged leaf wetness."
+    ]
+  },
+
+  "Peach___healthy": {
+    "disease": "Healthy Peach Leaf",
+    "cause": "No disease detected.",
+    "symptoms": "No major visible disease symptoms detected.",
+    "treatment": [
+      "No disease treatment is required.",
+      "Continue regular plant monitoring."
+    ],
+    "prevention": [
+      "Maintain good orchard sanitation.",
+      "Provide appropriate water and nutrients.",
+      "Inspect leaves regularly."
+    ]
+  },
+
+  "Pepper,_bell___Bacterial_spot": {
+    "disease": "Pepper Bacterial Spot",
+    "cause": "Bacterial disease caused by Xanthomonas species.",
+    "symptoms": "Small dark water-soaked spots on leaves, stems, and fruit.",
+    "treatment": [
+      "Remove severely infected plant material.",
+      "Avoid overhead irrigation and handling plants when foliage is wet.",
+      "Use appropriate disease-management products according to local recommendations."
+    ],
+    "prevention": [
+      "Use disease-free seed and transplants.",
+      "Maintain good sanitation.",
+      "Avoid prolonged leaf wetness."
+    ]
+  },
+
+  "Pepper,_bell___healthy": {
+    "disease": "Healthy Pepper Leaf",
+    "cause": "No disease detected.",
+    "symptoms": "No major visible disease symptoms detected.",
+    "treatment": [
+      "No disease treatment is required.",
+      "Continue normal plant care and monitoring."
+    ],
+    "prevention": [
+      "Maintain good irrigation and nutrition.",
+      "Monitor plants regularly.",
+      "Maintain good garden sanitation."
+    ]
+  },
+
+  "Potato___Early_blight": {
+    "disease": "Potato Early Blight",
+    "cause": "Fungal disease caused by Alternaria species.",
+    "symptoms": "Dark brown circular lesions, often with concentric rings, on older leaves.",
+    "treatment": [
+      "Remove severely infected leaves where practical.",
+      "Maintain adequate plant nutrition to reduce plant stress.",
+      "Use an appropriate fungicide according to the product label and local recommendations."
+    ],
+    "prevention": [
+      "Rotate crops where practical.",
+      "Remove infected plant debris.",
+      "Avoid prolonged leaf wetness."
+    ]
+  },
+
+  "Potato___Late_blight": {
+    "disease": "Potato Late Blight",
+    "cause": "Oomycete disease caused by Phytophthora infestans.",
+    "symptoms": "Water-soaked dark lesions that can rapidly expand, especially under cool and wet conditions.",
+    "treatment": [
+      "Remove severely infected plant material where practical.",
+      "Use an appropriate late-blight management program according to local agricultural guidance.",
+      "Avoid overhead irrigation when possible.",
+      "Act quickly because late blight can spread rapidly."
+    ],
+    "prevention": [
+      "Use healthy seed material.",
+      "Monitor weather and crop conditions.",
+      "Remove infected plant debris."
+    ]
+  },
+
+  "Potato___healthy": {
+    "disease": "Healthy Potato Leaf",
+    "cause": "No disease detected.",
+    "symptoms": "No major visible disease symptoms detected.",
+    "treatment": [
+      "No disease treatment is required.",
+      "Continue regular crop monitoring."
+    ],
+    "prevention": [
+      "Use healthy planting material.",
+      "Maintain appropriate irrigation and nutrition.",
+      "Monitor plants regularly."
+    ]
+  },
+
+  "Raspberry___healthy": {
+    "disease": "Healthy Raspberry Leaf",
+    "cause": "No disease detected.",
+    "symptoms": "No major visible disease symptoms detected.",
+    "treatment": [
+      "No disease treatment is required.",
+      "Continue normal plant care and monitoring."
+    ],
+    "prevention": [
+      "Maintain good air circulation.",
+      "Remove diseased plant material promptly.",
+      "Monitor plants regularly."
+    ]
+  },
+
+  "Soybean___healthy": {
+    "disease": "Healthy Soybean Leaf",
+    "cause": "No disease detected.",
+    "symptoms": "No major visible disease symptoms detected.",
+    "treatment": [
+      "No disease treatment is required.",
+      "Continue regular crop monitoring."
+    ],
+    "prevention": [
+      "Maintain appropriate irrigation and nutrition.",
+      "Monitor plants for disease symptoms.",
+      "Follow good crop management practices."
+    ]
+  },
+
+  "Squash___Powdery_mildew": {
+    "disease": "Squash Powdery Mildew",
+    "cause": "Fungal disease caused by powdery mildew fungi.",
+    "symptoms": "White powdery patches on leaf surfaces followed by yellowing and reduced plant vigor.",
+    "treatment": [
+      "Remove severely infected leaves where practical.",
+      "Improve air circulation around plants.",
+      "Use an appropriate fungicide according to the product label and local recommendations."
+    ],
+    "prevention": [
+      "Avoid overcrowding plants.",
+      "Maintain good air circulation.",
+      "Monitor leaves regularly."
+    ]
+  },
+
+  "Strawberry___Leaf_scorch": {
+    "disease": "Strawberry Leaf Scorch",
+    "cause": "Fungal disease caused by Diplocarpon species.",
+    "symptoms": "Dark purple to reddish leaf spots that can enlarge and cause leaf tissue to appear scorched.",
+    "treatment": [
+      "Remove severely infected leaves and plant debris.",
+      "Improve airflow around plants.",
+      "Use appropriate fungicide management according to local recommendations."
+    ],
+    "prevention": [
+      "Maintain good sanitation.",
+      "Avoid excessive leaf wetness.",
+      "Use healthy planting material."
+    ]
+  },
+
+  "Strawberry___healthy": {
+    "disease": "Healthy Strawberry Leaf",
+    "cause": "No disease detected.",
+    "symptoms": "No major visible disease symptoms detected.",
+    "treatment": [
+      "No disease treatment is required.",
+      "Continue regular plant monitoring."
+    ],
+    "prevention": [
+      "Maintain good plant spacing.",
+      "Provide appropriate water and nutrition.",
+      "Remove diseased leaves promptly."
+    ]
+  },
+
+  "Tomato___Bacterial_spot": {
+    "disease": "Tomato Bacterial Spot",
+    "cause": "Bacterial disease caused by Xanthomonas species.",
+    "symptoms": "Small dark spots on leaves, stems, and fruit that may enlarge under favorable conditions.",
+    "treatment": [
+      "Remove severely infected leaves and plant debris.",
+      "Avoid overhead irrigation and handling plants when wet.",
+      "Use appropriate disease-management products according to local recommendations."
+    ],
+    "prevention": [
+      "Use disease-free seed and transplants.",
+      "Maintain good sanitation.",
+      "Avoid prolonged leaf wetness."
+    ]
+  },
+
+  "Tomato___Early_blight": {
+    "disease": "Tomato Early Blight",
+    "cause": "Fungal disease caused by Alternaria species.",
+    "symptoms": "Dark brown spots with concentric rings, usually beginning on older leaves.",
+    "treatment": [
+      "Remove severely infected leaves.",
+      "Improve airflow around plants.",
+      "Maintain adequate plant nutrition.",
+      "Use an appropriate fungicide according to the product label and local recommendations."
+    ],
+    "prevention": [
+      "Rotate crops where practical.",
+      "Remove infected plant debris.",
+      "Avoid prolonged leaf wetness."
+    ]
+  },
+
+  "Tomato___Late_blight": {
+    "disease": "Tomato Late Blight",
+    "cause": "Oomycete disease caused by Phytophthora infestans.",
+    "symptoms": "Dark water-soaked lesions that may rapidly expand on leaves and stems.",
+    "treatment": [
+      "Remove severely infected plant material.",
+      "Use an appropriate late-blight management program according to local agricultural guidance.",
+      "Avoid overhead irrigation where possible.",
+      "Act quickly because late blight can spread rapidly."
+    ],
+    "prevention": [
+      "Use healthy planting material.",
+      "Monitor weather and crop conditions.",
+      "Remove infected plant debris."
+    ]
+  },
+
+  "Tomato___Leaf_Mold": {
+    "disease": "Tomato Leaf Mold",
+    "cause": "Fungal disease caused by Passalora fulva.",
+    "symptoms": "Yellow patches on upper leaf surfaces with olive-green to brown fungal growth on the underside.",
+    "treatment": [
+      "Improve ventilation and reduce humidity around plants.",
+      "Remove severely infected leaves.",
+      "Avoid prolonged leaf wetness.",
+      "Use an appropriate fungicide according to local recommendations."
+    ],
+    "prevention": [
+      "Increase air circulation.",
+      "Avoid excessive humidity.",
+      "Remove infected plant material."
+    ]
+  },
+
+  "Tomato___Septoria_leaf_spot": {
+    "disease": "Tomato Septoria Leaf Spot",
+    "cause": "Fungal disease caused by Septoria lycopersici.",
+    "symptoms": "Small circular spots with dark margins and lighter centers, often beginning on lower leaves.",
+    "treatment": [
+      "Remove infected lower leaves.",
+      "Remove plant debris from the growing area.",
+      "Avoid overhead irrigation.",
+      "Use an appropriate fungicide according to local recommendations."
+    ],
+    "prevention": [
+      "Practice crop rotation.",
+      "Maintain good garden sanitation.",
+      "Avoid prolonged leaf wetness."
+    ]
+  },
+
+  "Tomato___Spider_mites_Two_spotted_spider_mite": {
+    "disease": "Tomato Spider Mites",
+    "cause": "Infestation by two-spotted spider mites.",
+    "symptoms": "Fine stippling, yellowing or bronzing of leaves, and possible webbing under heavy infestation.",
+    "treatment": [
+      "Inspect the undersides of leaves carefully.",
+      "Use a strong water spray to dislodge mites where appropriate.",
+      "Use an appropriate miticide or biological control according to local recommendations.",
+      "Avoid unnecessary broad-spectrum insecticide use that can harm beneficial predators."
+    ],
+    "prevention": [
+      "Monitor plants regularly.",
+      "Reduce excessive plant stress.",
+      "Encourage beneficial predatory insects where practical."
+    ]
+  },
+
+  "Tomato___Target_Spot": {
+    "disease": "Tomato Target Spot",
+    "cause": "Fungal disease caused by Corynespora cassiicola.",
+    "symptoms": "Brown circular lesions with concentric target-like rings on leaves and other plant tissues.",
+    "treatment": [
+      "Remove severely infected leaves.",
+      "Improve air circulation.",
+      "Avoid prolonged leaf wetness.",
+      "Use an appropriate fungicide according to local recommendations."
+    ],
+    "prevention": [
+      "Remove infected plant debris.",
+      "Maintain good plant spacing.",
+      "Practice crop rotation where practical."
+    ]
+  },
+
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "disease": "Tomato Yellow Leaf Curl Virus",
+    "cause": "Viral disease transmitted primarily by whiteflies.",
+    "symptoms": "Leaf curling, yellowing, stunted growth, and reduced fruit production.",
+    "treatment": [
+      "There is no direct cure for an infected plant.",
+      "Remove severely infected plants according to local disease-management guidance.",
+      "Control whitefly vectors using integrated pest management.",
+      "Use resistant varieties where available."
+    ],
+    "prevention": [
+      "Control whitefly populations.",
+      "Use healthy transplants.",
+      "Use resistant varieties where available.",
+      "Remove infected plants promptly."
+    ]
+  },
+
+  "Tomato___Tomato_mosaic_virus": {
+    "disease": "Tomato Mosaic Virus",
+    "cause": "Viral disease caused by Tomato mosaic virus.",
+    "symptoms": "Mosaic patterns, mottling, leaf distortion, and possible reduction in plant growth.",
+    "treatment": [
+      "There is no direct cure for an infected plant.",
+      "Remove severely infected plants.",
+      "Disinfect tools and hands after handling infected plants.",
+      "Avoid spreading plant sap between plants."
+    ],
+    "prevention": [
+      "Use clean seed and planting material.",
+      "Disinfect tools regularly.",
+      "Remove infected plants promptly.",
+      "Avoid unnecessary handling of plants."
+    ]
+  },
+
+  "Tomato___healthy": {
+    "disease": "Healthy Tomato Leaf",
+    "cause": "No disease detected.",
+    "symptoms": "No major visible disease symptoms detected.",
+    "treatment": [
+      "No disease treatment is required.",
+      "Continue regular monitoring and normal plant care."
+    ],
+    "prevention": [
+      "Maintain appropriate irrigation and nutrition.",
+      "Monitor leaves regularly.",
+      "Maintain good garden sanitation."
+    ]
+  }
+}
